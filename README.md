@@ -18,28 +18,28 @@ Ma collection, mes albums, mes playlists — sans abonnement ni publicité.
 
 ## L'idée
 
-Les plateformes de streaming louent la musique. **mini HPX part de l'inverse** : tu as tes fichiers
-(MP3, FLAC, M4A…), et tu veux une belle interface pour les écouter, les ranger et les retrouver
+Les plateformes de streaming louent la musique. **mini HPX part de l'inverse** : j'ai mes fichiers
+(MP3, FLAC, M4A…), et je voulais une belle interface pour les écouter, les ranger et les retrouver
 partout — sans rien céder à personne.
 
 Le tout dans une appli légère, avec un cœur en Rust, faite sur mesure pour mon usage.
 
 ## Ce qu'elle fait
 
-### 🎵 Ta bibliothèque
-- Scan automatique de tes dossiers, lecture des tags, nouveaux sons détectés en direct.
+### 🎵 La bibliothèque
+- Scan automatique des dossiers, lecture des tags, nouveaux sons détectés en direct.
 - Albums, artistes, titres avec pochettes, recherche instantanée.
 - Page artiste : albums, singles, EP et featurings.
 
 ### ▶️ Le lecteur
 - Lecture sans coupure ou fondu enchaîné, aléatoire, répétition.
 - File d'attente modifiable au glisser-déposer.
-- Reprise là où tu t'étais arrêté, touches média du clavier et du casque, panneau média de Windows.
+- Reprise là où la lecture s'était arrêtée, touches média du clavier et du casque, panneau média de Windows.
 - Fenêtre fermée, la musique continue depuis la zone de notification.
 
 ### 📚 Playlists et souvenirs
 - Playlists, titres likés, historique, « plus écoutés ».
-- Import de tes playlists Spotify et des `.m3u` (VLC, foobar2000…).
+- Import des playlists Spotify et des `.m3u` (VLC, foobar2000…).
 
 ### 🏠 Ma musique, partout
 - Ma bibliothèque écoutée en streaming, sans rien copier sur le PC.
