@@ -4,7 +4,7 @@
 
 **Le lecteur de musique pour ceux qui possèdent leur musique.**
 
-Ta collection, tes albums, tes playlists — sur ton PC, sans abonnement ni publicité.
+Ma collection, mes albums, mes playlists — sans abonnement ni publicité.
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![Rust](https://img.shields.io/badge/c%C5%93ur-Rust-B7410E?logo=rust&logoColor=white)
@@ -22,8 +22,7 @@ Les plateformes de streaming louent la musique. **mini HPX part de l'inverse** :
 (MP3, FLAC, M4A…), et tu veux une belle interface pour les écouter, les ranger et les retrouver
 partout — sans rien céder à personne.
 
-Le tout dans une appli légère, avec un cœur en Rust, pensée pour un cercle de proches qui partagent
-leur musique.
+Le tout dans une appli légère, avec un cœur en Rust, faite sur mesure pour mon usage.
 
 ## Ce qu'elle fait
 
@@ -41,17 +40,16 @@ leur musique.
 ### 📚 Playlists et souvenirs
 - Playlists, titres likés, historique, « plus écoutés ».
 - Import de tes playlists Spotify et des `.m3u` (VLC, foobar2000…).
-- Profils pour toute la famille : chacun ses playlists, ses likes et ses stats.
 
-### 🏠 La musique partagée
-- Une bibliothèque commune entre proches, écoutée en streaming sans rien copier sur ton PC.
+### 🏠 Ma musique, partout
+- Ma bibliothèque écoutée en streaming, sans rien copier sur le PC.
 - Playlists et likes synchronisés entre le PC et le téléphone.
-- Les sons que tu ajoutes rejoignent la bibliothèque commune tout seuls.
+- Les sons ajoutés sur le PC rejoignent la bibliothèque tout seuls.
 
 ## Accès
 
-mini HPX est un **projet privé**, réservé à un cercle de proches. L'appli ne fonctionne qu'avec un
-accès fourni par l'administrateur.
+mini HPX est un **projet personnel et privé**, fait pour mon usage. L'appli n'est pas ouverte au
+public et ne fonctionne qu'avec mon accès.
 
 Mises à jour automatiques et signées.
 
