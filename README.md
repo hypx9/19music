@@ -59,12 +59,12 @@ Le tout dans une appli légère, avec un cœur en Rust, faite sur mesure pour mo
 - Les sons du PC restent lisibles sans serveur ; ceux du serveur reviennent dès qu'il répond.
 - Sur le téléphone, les playlists se téléchargent pour écouter en déplacement, sans réseau.
 
-### 👤 Comptes et profils
-- Plusieurs profils sur un même PC : chacun ses playlists, ses likes et ses stats.
+### 👤 Comptes
 - Un compte par personne sur le serveur de la maison : les mêmes identifiants sur le PC et le téléphone.
 - Chaque PC doit être autorisé avant de s'ouvrir ; un PC retiré ne s'ouvre plus.
 - Invitation par code : un proche se connecte de chez lui sans rien installer d'autre.
 - Profil exportable sur une clé USB pour le retrouver sur un autre PC.
+- Chacun ses playlists, ses likes et ses stats, liés à son compte.
 
 ### 🔄 Synchro PC ↔ téléphone
 - Playlists et likes synchronisés **dans les deux sens** entre le PC et l'appli iPhone, toutes les
