@@ -6,12 +6,12 @@
 
 Ma collection, mes albums, mes playlists — sur le PC et sur le téléphone, sans abonnement ni publicité.
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
-![iPhone](https://img.shields.io/badge/iPhone-Subsonic-000000?logo=apple&logoColor=white)
-![Rust](https://img.shields.io/badge/c%C5%93ur-Rust-B7410E?logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?logo=tauri&logoColor=white)
-![React](https://img.shields.io/badge/interface-React-61DAFB?logo=react&logoColor=black)
-![Version](https://img.shields.io/github/v/release/hypx9/19music?label=version&color=8b5cf6)
+[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)](https://github.com/hypx9/19music/releases/latest)
+[![iPhone](https://img.shields.io/badge/iPhone-Subsonic-000000?logo=apple&logoColor=white)](https://www.subsonic.org/pages/api.jsp)
+[![Rust](https://img.shields.io/badge/c%C5%93ur-Rust-B7410E?logo=rust&logoColor=white)](https://www.rust-lang.org/fr)
+[![Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?logo=tauri&logoColor=white)](https://tauri.app)
+[![React](https://img.shields.io/badge/interface-React-61DAFB?logo=react&logoColor=black)](https://react.dev)
+[![Version](https://img.shields.io/github/v/release/hypx9/19music?label=version&color=8b5cf6)](https://github.com/hypx9/19music/releases/latest)
 
 </div>
 
@@ -78,6 +78,12 @@ Le tout dans une appli légère, avec un cœur en Rust, faite sur mesure pour mo
 - Couleurs de l'appli au choix.
 - Visite guidée au premier lancement.
 - Sauvegarde automatique chaque semaine, lancement possible avec Windows.
+
+## La musique
+
+Toute la musique écoutée avec 19Music vient de **ma propre collection** : des fichiers que je
+possède et dont j'ai les droits. Rien n'est diffusé au public : le serveur de la maison reste privé,
+réservé à mes proches, et ce dépôt ne contient aucun son.
 
 ## Accès
 
